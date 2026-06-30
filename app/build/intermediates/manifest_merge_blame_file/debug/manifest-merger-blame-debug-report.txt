@@ -1,0 +1,155 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.workshop.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-feature
+11-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:4:5-89
+12        android:name="android.hardware.camera.any"
+12-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:4:19-61
+13        android:required="false" />
+13-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:4:62-86
+14
+15    <uses-permission android:name="android.permission.CAMERA" />
+15-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:5:5-65
+15-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:5:22-62
+16    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+16-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:6:5-71
+16-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:6:22-68
+17
+18    <permission
+18-->[androidx.core:core:1.12.0] C:\Users\shiv1\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+19        android:name="com.workshop.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+19-->[androidx.core:core:1.12.0] C:\Users\shiv1\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+20        android:protectionLevel="signature" />
+20-->[androidx.core:core:1.12.0] C:\Users\shiv1\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+21
+22    <uses-permission android:name="com.workshop.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+22-->[androidx.core:core:1.12.0] C:\Users\shiv1\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+22-->[androidx.core:core:1.12.0] C:\Users\shiv1\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+23
+24    <application
+24-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:8:5-24:19
+25        android:allowBackup="true"
+25-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:9:9-35
+26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+26-->[androidx.core:core:1.12.0] C:\Users\shiv1\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+27        android:debuggable="true"
+28        android:extractNativeLibs="false"
+29        android:icon="@android:drawable/sym_def_app_icon"
+29-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:10:9-58
+30        android:label="@string/app_name"
+30-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:11:9-41
+31        android:supportsRtl="true"
+31-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:12:9-35
+32        android:theme="@android:style/Theme.DeviceDefault.NoActionBar" >
+32-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:13:9-71
+33        <activity
+33-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:15:9-23:20
+34            android:name="com.workshop.app.MainActivity"
+34-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:16:13-41
+35            android:exported="true"
+35-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:17:13-36
+36            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" >
+36-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:18:13-75
+37            <intent-filter>
+37-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:19:13-22:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:20:17-69
+38-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:20:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:21:17-77
+40-->C:\Users\shiv1\.gemini\antigravity-ide\scratch\vehicle-workshop-app\app\src\main\AndroidManifest.xml:21:27-74
+41            </intent-filter>
+42        </activity>
+43
+44        <service
+44-->[androidx.camera:camera-camera2:1.3.4] C:\Users\shiv1\.gradle\caches\transforms-3\9d3ac0418839d7f376749040892664b9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:24:9-33:19
+45            android:name="androidx.camera.core.impl.MetadataHolderService"
+45-->[androidx.camera:camera-camera2:1.3.4] C:\Users\shiv1\.gradle\caches\transforms-3\9d3ac0418839d7f376749040892664b9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:25:13-75
+46            android:enabled="false"
+46-->[androidx.camera:camera-camera2:1.3.4] C:\Users\shiv1\.gradle\caches\transforms-3\9d3ac0418839d7f376749040892664b9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:26:13-36
+47            android:exported="false" >
+47-->[androidx.camera:camera-camera2:1.3.4] C:\Users\shiv1\.gradle\caches\transforms-3\9d3ac0418839d7f376749040892664b9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:27:13-37
+48            <meta-data
+48-->[androidx.camera:camera-camera2:1.3.4] C:\Users\shiv1\.gradle\caches\transforms-3\9d3ac0418839d7f376749040892664b9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:30:13-32:89
+49                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+49-->[androidx.camera:camera-camera2:1.3.4] C:\Users\shiv1\.gradle\caches\transforms-3\9d3ac0418839d7f376749040892664b9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:31:17-103
+50                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+50-->[androidx.camera:camera-camera2:1.3.4] C:\Users\shiv1\.gradle\caches\transforms-3\9d3ac0418839d7f376749040892664b9\transformed\camera-camera2-1.3.4\AndroidManifest.xml:32:17-86
+51        </service>
+52
+53        <provider
+53-->[androidx.emoji2:emoji2:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\161d2e0566de4dbd90cbc47319c186f1\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+54            android:name="androidx.startup.InitializationProvider"
+54-->[androidx.emoji2:emoji2:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\161d2e0566de4dbd90cbc47319c186f1\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+55            android:authorities="com.workshop.app.androidx-startup"
+55-->[androidx.emoji2:emoji2:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\161d2e0566de4dbd90cbc47319c186f1\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+56            android:exported="false" >
+56-->[androidx.emoji2:emoji2:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\161d2e0566de4dbd90cbc47319c186f1\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+57            <meta-data
+57-->[androidx.emoji2:emoji2:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\161d2e0566de4dbd90cbc47319c186f1\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+58                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+58-->[androidx.emoji2:emoji2:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\161d2e0566de4dbd90cbc47319c186f1\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+59                android:value="androidx.startup" />
+59-->[androidx.emoji2:emoji2:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\161d2e0566de4dbd90cbc47319c186f1\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+60            <meta-data
+60-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\shiv1\.gradle\caches\transforms-3\01096349b0936ba7f741e909295c017b\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+61-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\shiv1\.gradle\caches\transforms-3\01096349b0936ba7f741e909295c017b\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+62                android:value="androidx.startup" />
+62-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\shiv1\.gradle\caches\transforms-3\01096349b0936ba7f741e909295c017b\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+64-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+65                android:value="androidx.startup" />
+65-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+66        </provider>
+67
+68        <receiver
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+69            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+70            android:directBootAware="false"
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+71            android:enabled="true"
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+72            android:exported="true"
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+73            android:permission="android.permission.DUMP" >
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+74            <intent-filter>
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+75                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+76            </intent-filter>
+77            <intent-filter>
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+78                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+79            </intent-filter>
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+81                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+84                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shiv1\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+85            </intent-filter>
+86        </receiver>
+87    </application>
+88
+89</manifest>
